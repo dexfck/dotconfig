@@ -1,0 +1,13 @@
+{
+    "Alt-/": "lua:comment.comment",
+    "Alt-d": "command:definition",
+    "Alt-f": "command:format",
+    "Alt-k": "command:hover",
+    "Alt-r": "command:references",
+    "Ctrl-PageDown": "CursorEnd",
+    "Ctrl-PageUp": "CursorStart",
+    "Ctrl-down": "ParagraphNext",
+    "Ctrl-up": "ParagraphPrevious",
+    "CtrlSpace": "command:lspcompletion",
+    "CtrlUnderscore": "lua:comment.comment",
+}

@@ -1,0 +1,24 @@
+[[keyboard.bindings]]
+key = "Left"
+mods = "Shift"
+action = "SelectLeft"
+
+[[keyboard.bindings]]
+key = "Right"
+mods = "Shift"
+action = "SelectRight"
+
+[[keyboard.bindings]]
+key = "Left"
+mods = "Control|Shift"
+action = "SelectWordLeft"
+
+[[keyboard.bindings]]
+key = "Right"
+mods = "Control|Shift"
+action = "SelectWordRight"
+
+[[keyboard.bindings]]
+key = "A"
+mods = "Control|Shift"
+action = "SelectAll"

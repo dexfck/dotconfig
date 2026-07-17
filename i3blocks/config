@@ -1,0 +1,30 @@
+# Configuración global
+separator=true
+separator_block_width=15
+
+[brillo]
+label=BRIGHTNESS:
+command=brightnessctl -m | awk -F, '{print $4}'
+interval=once
+signal=1
+
+[volumen]
+command=mute=$(pactl get-sink-mute @DEFAULT_SINK@ | awk '{print $2}'); vol=$(pactl get-sink-volume @DEFAULT_SINK@ | head -n 1 | awk '{print $5}'); if [ "$mute" = "yes" ]; then echo "VOLUME (muted): $vol"; else echo "VOLUME: $vol"; fi
+interval=once
+signal=2
+
+[bateria]
+label=BATTERY:
+command=acpi -b | awk -F', ' '{print $2 " " $3}'
+# Optimizado: Checar batería cada 1 minuto es suficiente
+interval=60
+
+[memoria]
+label=RAM:
+command=free -h | awk '/^Mem:/ {print $3 "/" $2}'
+# Optimizado: Checar RAM cada 10 segundos
+interval=10
+
+[hora]
+command=date '+%D %H:%M'
+interval=60
